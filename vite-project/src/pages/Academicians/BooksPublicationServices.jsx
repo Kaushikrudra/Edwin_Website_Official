@@ -915,6 +915,50 @@ export default function EdwinGroupPublicationsPage() {
         </div>
       </section>
 
+      <section className="bg-[#EEF5FF] py-10 px-4">
+  <div className="mx-auto max-w-7xl">
+    <div className="mb-8 text-center">
+      <h2 className="text-4xl font-bold text-[#082B63]">
+        Book Publication Records
+      </h2>
+      <p className="mt-3 text-gray-600">
+        View all book publication details.
+      </p>
+    </div>
+
+    <div className="overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-xl">
+      <iframe
+        src="https://edwin.co.in/member/new/get-book.php?id=3"
+        title="Book Publication Records"
+        className="h-[340px] w-full"
+        frameBorder="0"
+      />
+    </div>
+  </div>
+</section>
+
+<section className="bg-[#EEF5FF] py-10 px-4">
+  <div className="mx-auto max-w-7xl">
+    <div className="mb-8 text-center">
+      <h2 className="text-4xl font-bold text-[#082B63]">
+        E-Book Publication Records
+      </h2>
+      <p className="mt-3 text-gray-600">
+        View all published e-books and publication details.
+      </p>
+    </div>
+
+    <div className="overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-xl">
+      <iframe
+        src="https://edwin.co.in/member/new/get-e-book.php?id=3"
+        title="E-Book Publication Records"
+        className="h-[270px] w-full"
+        frameBorder="0"
+      />
+    </div>
+  </div>
+</section>
+
       <section id="edited-books" className="bg-[#FFFFFF] px-5 py-20">
         <div className="mx-auto max-w-[1200px]">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">

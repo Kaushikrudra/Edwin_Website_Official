@@ -352,7 +352,7 @@ export default function EditorialBoardPage() {
           <div className="rounded-[26px] bg-white border border-[#D6E0F0] shadow-inner overflow-hidden">
             <iframe
               title="Zoho Editorial Board Report"
-              className="w-full h-[680px] border-0"
+              className="w-full h-[700px] border-0"
               src="https://creatorapp.zohopublic.in/edwininc/editorial-board/report-embed/All_Contacts/OKBtwFgmpdN0qJPHh33DfX0eBwtpDwOjNMZY8AxMtqbUCEvU1rdzDpmgx3pBYOVkPttnPf7kMPG1PtuFdVhzGRw6FwjHyUvJEUYK"
             />
           </div>
@@ -361,6 +361,33 @@ export default function EditorialBoardPage() {
     </div>
   </div>
 </section>
+
+
+<section className="bg-[#EEF5FF] py-16 px-4">
+  <div className="mx-auto max-w-7xl">
+
+    <div className="mb-8 text-center">
+      <h2 className="text-4xl font-bold text-[#082B63]">
+        Editorial Board Members
+      </h2>
+      <p className="mt-3 text-gray-600">
+        View all registered editorial board members.
+      </p>
+    </div>
+
+    <div className="overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-xl">
+      <iframe
+        src="https://edwin.co.in/member/new/get-members.php?id=3"
+        title="Editorial Board Members"
+        className="h-[500px] w-full"
+        frameBorder="0"
+      />
+    </div>
+
+  </div>
+</section>
+
+
 
       <section className="bg-[#FFFFFF] px-5 py-20">
         <div className="mx-auto grid max-w-[1200px] gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
@@ -416,6 +443,51 @@ export default function EditorialBoardPage() {
           </div>
         </div>
       </section>
+
+    <section id="become-a-member" className="bg-gradient-to-br from-[#eef6ff] via-white to-[#eaf2ff] px-5 py-20">
+      <div className="mx-auto max-w-[1050px] rounded-3xl border border-blue-100 bg-white px-6 py-12 text-center shadow-2xl md:px-12">
+        <span className="mb-5 inline-block rounded-full bg-blue-50 px-5 py-2 text-sm font-bold tracking-wide text-blue-700">
+          Professional Membership
+        </span>
+
+        <h2 className="mb-5 text-3xl font-extrabold text-[#0b2c5f] md:text-[38px]">
+          Become a Member of Edwin Incorporation
+        </h2>
+
+        <p className="mx-auto mb-8 max-w-[850px] text-base leading-8 text-gray-600 md:text-[17px]">
+          Join Edwin Incorporation’s academic and professional network designed
+          for researchers, academicians, editors, reviewers, scholars, and
+          industry experts. Get connected with meaningful academic opportunities,
+          collaborations, and professional recognition.
+        </p>
+
+        <div className="my-9 grid grid-cols-1 gap-4 md:grid-cols-4">
+          {[
+            "Academic Networking",
+            "Professional Recognition",
+            "Research Collaboration",
+            "Membership Opportunities",
+          ].map((item) => (
+            <div
+              key={item}
+              className="rounded-2xl border border-blue-100 bg-[#f6f9ff] px-4 py-4 font-semibold text-[#12345f]"
+            >
+              ✓ {item}
+            </div>
+          ))}
+        </div>
+
+        <a
+          href="https://member.edwin.co.in/new/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 inline-block rounded-full bg-gradient-to-br from-blue-700 to-blue-900 px-9 py-4 text-[17px] font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1"
+        >
+          Apply for Membership
+        </a>
+      </div>
+    </section>
+
 
      {/* ZOHO FORM SECTION */}
 <section id="editorial-board-form" className="relative py-10 bg-gradient-to-br from-[#F8FBFF] via-white to-[#EAF1FB] overflow-hidden">

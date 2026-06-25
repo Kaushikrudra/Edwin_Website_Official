@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React Test Report — vite-project</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0f0f1a; color: #e0e0e0; min-height: 100vh; }
+    .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); padding: 40px; border-bottom: 2px solid #533483; }
+    .header h1 { font-size: 28px; font-weight: 700; color: #fff; }
+    .header h1 span { color: #e94560; }
+    .header p { color: #888; margin-top: 6px; font-size: 14px; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 30px 20px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 30px; }
+    .card { background: #1a1a2e; border: 1px solid #2a2a4a; border-radius: 12px; padding: 20px; text-align: center; }
+    .card .num { font-size: 36px; font-weight: 800; }
+    .card .lbl { font-size: 12px; color: #888; margin-top: 4px; text-transform: uppercase; letter-spacing: 1px; }
+    .green { color: #4ade80; } .red { color: #f87171; } .yellow { color: #fbbf24; } .blue { color: #60a5fa; } .purple { color: #c084fc; }
+    .section { background: #1a1a2e; border: 1px solid #2a2a4a; border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+    .section h2 { font-size: 16px; font-weight: 600; color: #c084fc; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+    .step-row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #2a2a4a; }
+    .step-row:last-child { border-bottom: none; }
+    .badge { font-size: 11px; padding: 3px 10px; border-radius: 20px; font-weight: 600; }
+    .badge-ok { background: #14532d; color: #4ade80; }
+    .badge-fail { background: #450a0a; color: #f87171; }
+    .badge-warn { background: #451a03; color: #fbbf24; }
+    .step-name { flex: 1; font-size: 14px; }
+    .step-detail { font-size: 12px; color: #666; }
+    .file-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+    .file-chip { background: #0f0f1a; border: 1px solid #2a2a4a; border-radius: 8px; padding: 8px 12px; font-size: 12px; font-family: monospace; color: #60a5fa; }
+    pre { background: #0a0a14; border: 1px solid #2a2a4a; border-radius: 8px; padding: 16px; font-size: 12px; overflow-x: auto; color: #ccc; white-space: pre-wrap; max-height: 400px; overflow-y: auto; }
+    .cmd-box { background: #0a0a14; border-left: 3px solid #533483; padding: 14px 16px; border-radius: 0 8px 8px 0; font-family: monospace; font-size: 13px; color: #a78bfa; margin: 8px 0; }
+    .footer { text-align: center; padding: 30px; color: #444; font-size: 12px; }
+    .tag { display: inline-block; background: #1a1a2e; border: 1px solid #533483; color: #a78bfa; border-radius: 6px; padding: 2px 8px; font-size: 11px; margin: 2px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div style="max-width:1000px;margin:0 auto">
+      <h1>React Auto-Tester <span>Report</span></h1>
+      <p>Project: vite-project &nbsp;|&nbsp; Generated: 12/6/2026, 11:58:48 am &nbsp;|&nbsp; Path: C:\Users\siddh\Desktop\edwinnew\vite-project</p>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- Stats Cards -->
+    <div class="cards">
+      <div class="card">
+        <div class="num green">103</div>
+        <div class="lbl">Components Found</div>
+      </div>
+      <div class="card">
+        <div class="num blue">103</div>
+        <div class="lbl">Test Files Created</div>
+      </div>
+      <div class="card">
+        <div class="num green">0</div>
+        <div class="lbl">Tests Passed</div>
+      </div>
+      <div class="card">
+        <div class="num green">0</div>
+        <div class="lbl">Tests Failed*</div>
+      </div>
+      <div class="card">
+        <div class="num purple">7/8</div>
+        <div class="lbl">Steps Success</div>
+      </div>
+    </div>
+
+    <!-- Steps -->
+    <div class="section">
+      <h2>⚙️ Setup Steps</h2>
+      
+        <div class="step-row">
+          <span class="badge badge-ok">OK</span>
+          <span class="step-name">Project detect</span>
+          <span class="step-detail">Vite</span>
+        </div>
+      
+        <div class="step-row">
+          <span class="badge badge-ok">OK</span>
+          <span class="step-name">Component scan</span>
+          <span class="step-detail">103 files</span>
+        </div>
+      
+        <div class="step-row">
+          <span class="badge badge-ok">OK</span>
+          <span class="step-name">Install packages</span>
+          <span class="step-detail">@testing-library/react, @testing-library/jest-dom, @testing-library/user-event, vitest, jsdom</span>
+        </div>
+      
+        <div class="step-row">
+          <span class="badge badge-ok">OK</span>
+          <span class="step-name">Vite config</span>
+          <span class="step-detail">Updated with test config</span>
+        </div>
+      
+        <div class="step-row">
+          <span class="badge badge-ok">OK</span>
+          <span class="step-name">setupTests.js</span>
+          <span class="step-detail">Created</span>
+        </div>
+      
+        <div class="step-row">
+          <span class="badge badge-ok">OK</span>
+          <span class="step-name">package.json scripts</span>
+          <span class="step-detail">Added test scripts</span>
+        </div>
+      
+        <div class="step-row">
+          <span class="badge badge-ok">OK</span>
+          <span class="step-name">Test files generate</span>
+          <span class="step-detail">103 created, 0 skipped</span>
+        </div>
+      
+        <div class="step-row">
+          <span class="badge badge-warn">WARN</span>
+          <span class="step-name">Run tests</span>
+          <span class="step-detail">Some failures - customize tests</span>
+        </div>
+      
+    </div>
+
+    <!-- Components Found -->
+    <div class="section">
+      <h2>🔍 Components Scanned (103)</h2>
+      <div class="file-grid">
+        <div class="file-chip">📄 App.jsx</div><div class="file-chip">📄 components\common\ApplyForm.jsx</div><div class="file-chip">📄 components\common\CTAButton.jsx</div><div class="file-chip">📄 components\common\FloatingWhatsApp.jsx</div><div class="file-chip">📄 components\common\ScrollToTop.jsx</div><div class="file-chip">📄 components\common\SectionHeader.jsx</div><div class="file-chip">📄 components\common\SEOManager.jsx</div><div class="file-chip">📄 components\common\ServiceCard.jsx</div><div class="file-chip">📄 components\common\WhatsAppFloat.jsx</div><div class="file-chip">📄 components\home\FacebookFeed.jsx</div><div class="file-chip">📄 components\home\HeroBanner.jsx</div><div class="file-chip">📄 components\home\ServicesGrid.jsx</div><div class="file-chip">📄 components\home\StatsCounter.jsx</div><div class="file-chip">📄 components\home\TestimonialsSlider.jsx</div><div class="file-chip">📄 components\layout\Footer.jsx</div><div class="file-chip">📄 components\layout\Navbar.jsx</div><div class="file-chip">📄 components\layout\TopBar.jsx</div><div class="file-chip">📄 main.jsx</div><div class="file-chip">📄 pages\Academicians\AcademicInstitutionalPartners.jsx</div><div class="file-chip">📄 pages\Academicians\ApplyForFellowship.jsx</div><div class="file-chip">📄 pages\Academicians\ApplyForPatentRegistration.jsx</div><div class="file-chip">📄 pages\Academicians\Awards.jsx</div><div class="file-chip">📄 pages\Academicians\BooksPublicationServices.jsx</div><div class="file-chip">📄 pages\Academicians\ConferenceApplyNow.jsx</div><div class="file-chip">📄 pages\Academicians\Doimember.jsx</div><div class="file-chip">📄 pages\Academicians\EditorialBoardMembership.jsx</div><div class="file-chip">📄 pages\Academicians\MembershipOthers.jsx</div><div class="file-chip">📄 pages\Academicians\MOOCSupports.jsx</div><div class="file-chip">📄 pages\Academicians\Onemember.jsx</div><div class="file-chip">📄 pages\Academicians\Professionalmember.jsx</div><div class="file-chip">📄 pages\Academicians\ResearchPaperPublicationServices.jsx</div><div class="file-chip">📄 pages\Academicians\ServicesToMembers.jsx</div><div class="file-chip">📄 pages\Contact\Contact.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\AppsForIOSAndAndroid.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\BusinessAutomation.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\Constructions.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\CSRFundingAssistant.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\DigitalMarketing.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\DOIPortal.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\Editors_NGO_Business.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\EdwinJournal.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\FreeDOI.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\HRSupportForBusiness.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\JournalHelpBoard.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\MembershipPortal.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\OpeningJournalServices.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\PaidDOICrossref.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\PrintEISSNAllotmentSupport.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\ServiceForBusiness.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\SimpleThemedPage.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\TechnicalSupportForIndexing.jsx</div><div class="file-chip">📄 pages\Editors_NGO_Business\WhatsappServices.jsx</div><div class="file-chip">📄 pages\Educational\AcademicNewsChannel.jsx</div><div class="file-chip">📄 pages\Educational\ApplyForNews.jsx</div><div class="file-chip">📄 pages\Educational\Educational.jsx</div><div class="file-chip">📄 pages\Educational\HelpForEducation.jsx</div><div class="file-chip">📄 pages\Educational\InternationalEducationalTours.jsx</div><div class="file-chip">📄 pages\Educational\NGOSupport.jsx</div><div class="file-chip">📄 pages\Educational\OnlineLearningMooc.jsx</div><div class="file-chip">📄 pages\Educational\PGProgrammes.jsx</div><div class="file-chip">📄 pages\Educational\PhDProgrammes.jsx</div><div class="file-chip">📄 pages\Educational\UGProgrammes.jsx</div><div class="file-chip">📄 pages\Gallery\Birthdays.jsx</div><div class="file-chip">📄 pages\Gallery\Conferences.jsx</div><div class="file-chip">📄 pages\Gallery\Gallery.jsx</div><div class="file-chip">📄 pages\Gallery\NationalCelebrations.jsx</div><div class="file-chip">📄 pages\Home\AboutUs.jsx</div><div class="file-chip">📄 pages\Home\ApplyForScheduleMeeting.jsx</div><div class="file-chip">📄 pages\Home\DEO.jsx</div><div class="file-chip">📄 pages\Home\Home.jsx</div><div class="file-chip">📄 pages\Home\Jobs.jsx</div><div class="file-chip">📄 pages\Home\PartnershipProgramme.jsx</div><div class="file-chip">📄 pages\NotFound.jsx</div><div class="file-chip">📄 pages\Pay_Now\FAQ.jsx</div><div class="file-chip">📄 pages\Pay_Now\FeedbackComplaintBox.jsx</div><div class="file-chip">📄 pages\Pay_Now\Paynow.jsx</div><div class="file-chip">📄 pages\Press\Press.jsx</div><div class="file-chip">📄 pages\RnD_EBI\ApplyForAPICalculator.jsx</div><div class="file-chip">📄 pages\RnD_EBI\ApplyForGrants.jsx</div><div class="file-chip">📄 pages\RnD_EBI\ApplyForMajorMinorproject.jsx</div><div class="file-chip">📄 pages\RnD_EBI\ApplyForPatentSupport.jsx</div><div class="file-chip">📄 pages\RnD_EBI\ApplyForPlagiarismDetector.jsx</div><div class="file-chip">📄 pages\RnD_EBI\ApplyForTurnitinSupport.jsx</div><div class="file-chip">📄 pages\RnD_EBI\ApplyNowWritingAssistance.jsx</div><div class="file-chip">📄 pages\RnD_EBI\EdwinAcademicImmigrationSolutions.jsx</div><div class="file-chip">📄 pages\RnD_EBI\FacultyCoGuideRegistration.jsx</div><div class="file-chip">📄 pages\RnD_EBI\IncreaseCitationDOI.jsx</div><div class="file-chip">📄 pages\RnD_EBI\OnlineMembershipArticlesAccessing.jsx</div><div class="file-chip">📄 pages\RnD_EBI\RnD_EBI.jsx</div><div class="file-chip">📄 pages\University_College\AdvertisementSupport.jsx</div><div class="file-chip">📄 pages\University_College\ApplyForHRSupport.jsx</div><div class="file-chip">📄 pages\University_College\ApplyForNAACSupport.jsx</div><div class="file-chip">📄 pages\University_College\ApplyForNBATrainingSupport.jsx</div><div class="file-chip">📄 pages\University_College\institutionalMembership.jsx</div><div class="file-chip">📄 pages\University_College\MembershipDELLNETT.jsx</div><div class="file-chip">📄 pages\University_College\NAACAssistance.jsx</div><div class="file-chip">📄 pages\University_College\NeedResourcePerson.jsx</div><div class="file-chip">📄 pages\University_College\PaperPublicationSupport.jsx</div><div class="file-chip">📄 pages\University_College\SponsorshipForOrganizingConference.jsx</div><div class="file-chip">📄 pages\University_College\SupportForProceedingPrinting.jsx</div><div class="file-chip">📄 pages\University_College\University_College.jsx</div><div class="file-chip">📄 RedirectHandler.jsx</div><div class="file-chip">📄 router.jsx</div>
+      </div>
+    </div>
+
+    <!-- Test Files Created -->
+    
+    <div class="section">
+      <h2>🧪 Test Files Created (103)</h2>
+      <div class="file-grid">
+        <div class="file-chip" style="color:#4ade80">✅ App.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\common\ApplyForm.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\common\CTAButton.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\common\FloatingWhatsApp.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\common\ScrollToTop.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\common\SectionHeader.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\common\SEOManager.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\common\ServiceCard.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\common\WhatsAppFloat.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\home\FacebookFeed.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\home\HeroBanner.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\home\ServicesGrid.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\home\StatsCounter.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\home\TestimonialsSlider.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\layout\Footer.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\layout\Navbar.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ components\layout\TopBar.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ main.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\AcademicInstitutionalPartners.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\ApplyForFellowship.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\ApplyForPatentRegistration.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\Awards.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\BooksPublicationServices.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\ConferenceApplyNow.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\Doimember.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\EditorialBoardMembership.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\MembershipOthers.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\MOOCSupports.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\Onemember.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\Professionalmember.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\ResearchPaperPublicationServices.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Academicians\ServicesToMembers.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Contact\Contact.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\AppsForIOSAndAndroid.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\BusinessAutomation.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\Constructions.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\CSRFundingAssistant.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\DigitalMarketing.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\DOIPortal.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\Editors_NGO_Business.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\EdwinJournal.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\FreeDOI.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\HRSupportForBusiness.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\JournalHelpBoard.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\MembershipPortal.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\OpeningJournalServices.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\PaidDOICrossref.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\PrintEISSNAllotmentSupport.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\ServiceForBusiness.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\SimpleThemedPage.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\TechnicalSupportForIndexing.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Editors_NGO_Business\WhatsappServices.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\AcademicNewsChannel.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\ApplyForNews.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\Educational.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\HelpForEducation.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\InternationalEducationalTours.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\NGOSupport.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\OnlineLearningMooc.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\PGProgrammes.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\PhDProgrammes.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Educational\UGProgrammes.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Gallery\Birthdays.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Gallery\Conferences.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Gallery\Gallery.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Gallery\NationalCelebrations.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Home\AboutUs.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Home\ApplyForScheduleMeeting.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Home\DEO.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Home\Home.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Home\Jobs.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Home\PartnershipProgramme.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\NotFound.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Pay_Now\FAQ.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Pay_Now\FeedbackComplaintBox.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Pay_Now\Paynow.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\Press\Press.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\ApplyForAPICalculator.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\ApplyForGrants.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\ApplyForMajorMinorproject.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\ApplyForPatentSupport.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\ApplyForPlagiarismDetector.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\ApplyForTurnitinSupport.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\ApplyNowWritingAssistance.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\EdwinAcademicImmigrationSolutions.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\FacultyCoGuideRegistration.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\IncreaseCitationDOI.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\OnlineMembershipArticlesAccessing.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\RnD_EBI\RnD_EBI.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\AdvertisementSupport.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\ApplyForHRSupport.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\ApplyForNAACSupport.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\ApplyForNBATrainingSupport.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\institutionalMembership.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\MembershipDELLNETT.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\NAACAssistance.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\NeedResourcePerson.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\PaperPublicationSupport.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\SponsorshipForOrganizingConference.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\SupportForProceedingPrinting.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ pages\University_College\University_College.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ RedirectHandler.test.jsx</div><div class="file-chip" style="color:#4ade80">✅ router.test.jsx</div>
+      </div>
+      <p style="color:#888;font-size:12px;margin-top:12px">* Template tests hain — apne component ke hisaab se customize karo</p>
+    </div>
+    
+
+    <!-- Next Steps -->
+    <div class="section">
+      <h2>🚀 Ab Kya Karna Hai</h2>
+      <p style="color:#888;font-size:13px;margin-bottom:12px">Yeh commands run karo apne project mein:</p>
+      <div class="cmd-box">npm test &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # ek baar run</div>
+      <div class="cmd-box">npm run test:watch &nbsp; # watch mode (save pe auto-run)</div>
+      <div class="cmd-box">npm run test:report &nbsp;# verbose output</div>
+      <br>
+      <p style="color:#888;font-size:13px;margin-bottom:8px">Generated test files customize karo:</p>
+      
+        <div class="cmd-box">src/App.test.jsx</div>
+      
+        <div class="cmd-box">src/components\common\ApplyForm.test.jsx</div>
+      
+        <div class="cmd-box">src/components\common\CTAButton.test.jsx</div>
+      
+    </div>
+
+    <!-- Test Output -->
+    <div class="section">
+      <h2>📋 Test Output Log</h2>
+      <pre>
+> vite-project@0.0.0 test
+> vitest run --reporter=verbose
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.8 [39m[90mC:/Users/siddh/Desktop/edwinnew/vite-project[39m
+
+ [32m✓[39m src/pages/RnD_EBI/OnlineMembershipArticlesAccessing.test.jsx[2m > [22mOnlineMembershipArticlesAccessing Component[2m > [22mrenders without crash[32m 66[2mms[22m[39m
+ [32m✓[39m src/pages/RnD_EBI/OnlineMembershipArticlesAccessing.test.jsx[2m > [22mOnlineMembershipArticlesAccessing Component[2m > [22mmounts successfully in DOM[32m 19[2mms[22m[39m
+ [32m✓[39m src/pages/Editors_NGO_Business/TechnicalSupportForIndexing.test.jsx[2m > [22mTechnicalSupportForIndexing Component[2m > [22mrenders without crash[32m 145[2mms[22m[39m
+ [32m✓[39m src/pages/Editors_NGO_Business/TechnicalSupportForIndexing.test.jsx[2m > [22mTechnicalSupportForIndexing Component[2m > [22mmounts successfully in DOM[32m 22[2mms[22m[39m
+ [32m✓[39m src/pages/Editors_NGO_Business/PrintEISSNAllotmentSupport.test.jsx[2m > [22mPrintEISSNAllotmentSupport Component[2m > [22mrenders without crash[32m 183[2mms[22m[39m
+ [32m✓[39m src/pages/Editors_NGO_Business/PrintEISSNAllotmentSupport.test.jsx[2m > [22mPrintEISSNAllotmentSupport Component[2m > [22mmounts successfully in DOM[32m 17[2mms[22m[39m
+ [32m✓[39m src/pages/RnD_EBI/EdwinAcademicImmigrationSolutions.test.jsx[2m > [22mEdwinAcademicImmigrationSolutions Component[2m > [22mrenders without crash[33m 657[2mms[22m[39m
+ [32m✓[39m src/pages/RnD_EBI/EdwinAcademicImmigrationSolutions.test.jsx[2m > [22mEdwinAcademicImmigrationSolutions Component[2m > [22mmounts successfully in DOM[32m 258[2mms[22m[39m
+[90mstderr[2m | src/pages/Academicians/ResearchPaperPublicationServices.test.jsx[2m > [22m[2mResearchPaperPublicationServices Component[2m > [22m[2mrenders without crash
+[22m[39mEncountered two children with the same key, `Smooth Publication Journey`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+React does not recognize the `allowTransparency` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `allowtransparency` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+
+[90mstderr[2m | src/pages/Academicians/ResearchPaperPublicationServices.test.jsx[2m > [22m[2mResearchPaperPublicationServices Component[2m > [22m[2mmounts successfully in DOM
+[22m[39mEncountered two children with the same key, `Smooth Publication Journey`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+ [31m×[39m src/pages/Academicians/ApplyForPatentRegistration.test.jsx[</pre>
+    </div>
+
+    <!-- Errors -->
+    
+
+  </div>
+
+  <div class="footer">
+    React Auto-Tester &nbsp;•&nbsp; Vite + React Testing Library &nbsp;•&nbsp; 12/6/2026, 11:58:48 am
+  </div>
+</body>
+</html>

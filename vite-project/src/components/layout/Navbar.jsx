@@ -85,13 +85,15 @@ const MENU_STRUCTURE = [
         submenu: [
           { label: 'Submit Paper Online', path: '/Researchpaper#registration-form' },
           { label: 'Bulk Paper Submission', path: '/Researchpaper#registration-form' },
+           { label: 'Formatting Tool', path: '/Researchpaper#formatting-tool' },
         ]
       },
       {
         label: 'Editorial Board Membership',
         path: '/editorial-board-membership',
         submenu: [
-          { label: 'Apply Now - Editorial Board Membership', path: '/editorial-board-membership#editorial-board-form' }
+          { label: 'Apply Now - Editorial Board Membership', path: '/editorial-board-membership#editorial-board-form' },
+           { label: 'Professional Membership', path: '/editorial-board-membership#become-a-member' },
         ]
       },
       {
@@ -178,6 +180,7 @@ const MENU_STRUCTURE = [
         path: '/apply-for-api-calculator',
         submenu: [
           { label: 'Apply For API Calculator', path: '/apply-for-api-calculator#api-form' },
+            { label: 'Smart API Calculator', path: '/apply-for-api-calculator#smart-api-calculator' },
         ]
       }
     ]
@@ -274,7 +277,7 @@ const MENU_STRUCTURE = [
         label: 'Services for NGO',
         path: '/ngo-support',
         submenu: [
-          { label: 'Membership portal', path: '/ngo-support#ngo-support-form' },
+          { label: 'Membership portal', path: 'https://member.edwin.co.in/new/' },
           { label: 'CSR Funding Assistant', path: '/ngo-support#ngo-support-form' },
         ]
       },
@@ -286,6 +289,7 @@ const MENU_STRUCTURE = [
           { label: 'Digital Marketing', path: '/services-for-business#website-application-form' },
           { label: 'Apps for IOS and Android', path: '/services-for-business#website-application-form' },
           { label: 'Whatsapp Services', path: '/services-for-business#website-application-form' },
+           { label: 'Smart Calling System', path: '/services-for-business#smart-calling-system' },
           { label: 'HR Support for Business', path: '/hr-support-for-business#form' },
           { label: "Edwin's Constructions", path: '/constructions' },
         ]
@@ -406,6 +410,9 @@ const NavItem = ({ item, depth = 0, onNavigate, flyoutDirection = 'right' }) => 
       setIsOpen((current) => !current);
       return;
     }
+    if (!hasSubmenu && isMobile && onNavigate) {
+  onNavigate();
+}
 
     if (onNavigate) onNavigate();
 
@@ -482,6 +489,23 @@ const NavItem = ({ item, depth = 0, onNavigate, flyoutDirection = 'right' }) => 
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+const [searchTerm, setSearchTerm] = useState("");
+
+const flattenMenu = (items) => {
+  let result = [];
+  items.forEach((item) => {
+    if (item.path) result.push({ label: item.label, path: item.path });
+    if (item.submenu) result = result.concat(flattenMenu(item.submenu));
+  });
+  return result;
+};
+
+const allMenuItems = flattenMenu(MENU_STRUCTURE);
+
+const filteredItems = allMenuItems.filter((item) =>
+  item.label.toLowerCase().includes(searchTerm.toLowerCase())
+);
+  
 
   return (
     <>
@@ -506,26 +530,49 @@ const Navbar = () => {
   </div>
         </div>
 
-        <div className="logo-section">
-          <div className="brand-box">
-            <img
-              src="https://www.academichelpstore.com/logo.jpeg"
-              alt="Logo"
-              className="brand-logo"
-            />
-            <div>
-              <div className="brand-title">Edwin_Incorporation</div>
-              <div className="brand-subtitle">
-                Services for Academicians || Universities || Colleges || Journals Editors || Admission Services
-              </div>
-            </div>
-          </div>
+     <div className="logo-section">
+  <div className="brand-box">
+    <img
+      src="https://www.academichelpstore.com/logo.jpeg"
+      alt="Logo"
+      className="brand-logo"
+    />
+    <div>
+      <div className="brand-title">Edwin_Incorporation</div>
+      <div className="brand-subtitle">
+        Services for Academicians || Universities || Colleges || Journals Editors || Admission Services
+      </div>
+    </div>
+  </div>
 
-          <div className="search-box">
-            <input type="text" placeholder="Search services..." />
-            <button type="button" aria-label="Search"><Search size={20} /></button>
-          </div>
-        </div>
+  <div className="search-box">
+    <input
+      type="text"
+      placeholder="Search services..."
+      value={searchTerm}
+      onChange={(e) => setSearchTerm(e.target.value)}
+    />
+
+    <button type="button" aria-label="Search">
+      <Search size={20} />
+    </button>
+
+    {searchTerm && (
+      <div className="search-results">
+        {filteredItems.slice(0, 8).map((item, index) => (
+          <Link
+            key={index}
+            to={item.path}
+            className="search-result-item"
+            onClick={() => setSearchTerm("")}
+          >
+            {item.label}
+          </Link>
+        ))}
+      </div>
+    )}
+  </div>
+</div>
 
         <button
           type="button"
@@ -594,6 +641,60 @@ const Navbar = () => {
           transition: all 0.25s ease;
         }
         .top-social a:hover { background: ${COLORS.accentGold}; color: ${COLORS.deepBlue}; }
+
+
+        @media (max-width: 768px) {
+  .top-bar {
+    padding: 7px 12px !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 6px !important;
+  }
+
+  .top-bar::after {
+    width: 100% !important;
+    height: 2px !important;
+  }
+
+  .top-left {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    text-align: center;
+  }
+
+  .top-left span {
+    font-size: 11px;
+    line-height: 1.3;
+  }
+
+  .top-divider {
+    display: none;
+  }
+
+  .top-social {
+    justify-content: center;
+    gap: 7px;
+  }
+
+  .top-social a {
+    width: 22px;
+    height: 22px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .top-left span {
+    font-size: 10px;
+  }
+
+  .top-social a {
+    width: 20px;
+    height: 20px;
+  }
+}
 
         .logo-section {
           background: ${COLORS.white};
@@ -672,6 +773,30 @@ const Navbar = () => {
           padding: 0 20px;
           cursor: pointer;
         }
+
+
+        .search-results {
+  position: absolute;
+  top: 45px;
+  left: 0;
+  width: 100%;
+  max-height: 320px;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+  z-index: 99999;
+}
+
+.search-result-item {
+  display: block;
+  padding: 12px 15px;
+  color: #111827;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
 
        .nav-menu {
   background: linear-gradient(90deg, ${COLORS.primaryBlue}, ${COLORS.deepBlue});

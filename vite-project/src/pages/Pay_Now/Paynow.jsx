@@ -211,6 +211,31 @@ export default function Pay2Edwin() {
           </div>
         </div>
       </section>
+      <section className="bg-white px-5 py-16">
+  <div className="mx-auto max-w-[650px] rounded-2xl border border-gray-200 bg-white p-8 text-center shadow-lg">
+    <h2 className="mb-3 text-2xl font-bold text-[#1f2b5c]">
+      International Payment via PayPal
+    </h2>
+
+    <p className="text-base leading-7 text-gray-700">
+      For international payments, please use our secure PayPal payment link.
+      Click the button below to proceed with your payment safely.
+    </p>
+
+    <p className="mt-3 text-[15px] text-gray-600">
+      <strong>Payment Link:</strong> PayPal Secure Checkout
+    </p>
+
+    <a
+      href="https://www.paypal.com/ncp/payment/KEZJY3W58W36G"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="mt-5 inline-block rounded-lg bg-[#ffc439] px-10 py-3 text-lg font-bold text-[#111] transition hover:bg-[#f2b600]"
+    >
+      Pay with PayPal
+    </a>
+  </div>
+</section>
 
       <section id="upi" className="relative bg-gradient-to-br from-white via-[#F8FBFF] to-[#EAF4FF] px-5 py-20">
         <div className="absolute -left-24 bottom-10 h-72 w-72 rounded-full bg-[#FFD35A]/12 blur-3xl" />

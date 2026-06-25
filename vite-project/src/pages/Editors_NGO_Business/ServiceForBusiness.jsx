@@ -639,6 +639,74 @@ export default function ApplyForWebsitePage() {
         </div>
       </section>
 
+
+    <section id="smart-calling-system" className="px-5 py-24 bg-gradient-to-br from-blue-50 to-white font-sans">
+      <div className="max-w-[1180px] mx-auto rounded-[32px] border border-blue-100 bg-gradient-to-br from-white to-blue-50 p-8 md:p-16 grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-11 items-center shadow-2xl">
+        
+        <div>
+          <span className="inline-block mb-5 rounded-full bg-blue-100 px-5 py-2 text-sm font-extrabold text-blue-700">
+            Edwin Communication Portal
+          </span>
+
+          <h2 className="mb-5 text-3xl md:text-[42px] font-black leading-tight text-[#082f66]">
+            Smart Calling System for Team & Client Support
+          </h2>
+
+          <p className="mb-8 max-w-[720px] text-base md:text-[17px] leading-8 text-gray-600">
+            A secure online calling portal designed to manage client
+            communication, follow-ups, calling records, and support activities
+            in one place.
+          </p>
+
+          <div className="mb-9 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {[
+              "Call Management",
+              "Client Follow-ups",
+              "Support Tracking",
+              "Team Workflow",
+            ].map((item) => (
+              <div
+                key={item}
+                className="rounded-2xl border border-blue-100 bg-white px-5 py-4 font-bold text-[#12345f] shadow-md"
+              >
+                <span className="mr-2 font-black text-blue-700">✓</span>
+                {item}
+              </div>
+            ))}
+          </div>
+
+          <a
+            href="https://delhicrest.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block rounded-full bg-gradient-to-br from-blue-700 to-blue-900 px-9 py-4 text-[17px] font-extrabold text-white shadow-lg transition duration-300 hover:-translate-y-1"
+          >
+            Open Calling System
+          </a>
+        </div>
+
+        <div className="rounded-[28px] bg-gradient-to-br from-blue-700 to-[#082f66] p-9">
+          <div className="rounded-[24px] bg-white px-7 py-11 text-center shadow-2xl">
+            <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-blue-50 text-4xl font-extrabold text-blue-700">
+              ☎
+            </div>
+
+            <h3 className="mb-3 text-2xl font-bold text-[#082f66]">
+              Live Calling Portal
+            </h3>
+
+            <p className="mb-6 text-gray-500">Connect • Track • Follow-up</p>
+
+            <button className="rounded-full bg-blue-50 px-6 py-3 font-extrabold text-blue-700">
+              Online Access
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  
+    
       <section className="bg-gradient-to-br from-white via-[#F8FBFF] to-[#EAF4FF] px-5 py-20">
         <div className="mx-auto max-w-[900px]">
           <div className="mb-10 text-center">

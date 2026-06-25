@@ -1,13 +1,13 @@
 export const ROUTES = {
   HOME: '/',
   ABOUT_US: '/about-us',
-  APPLY_FOR_JOBS: '/apply-for-jobs',
+  APPLY_FOR_JOBS: '/jobs',
   APPLY_SCHEDULE_MEETING: '/apply-schedule-meeting',
   PARTNERSHIP_PROGRAMME: '/partnership-programme',
   AWARDS: '/awards',
   DEO: '/deo',
 
-  ACADEMICIANS: '/academicians',
+  ACADEMICIANS: '/Researchpaper',
   RESEARCH_PAPER_PUBLICATION_SERVICES: '/research-paper-publication-services',
   EDITORIAL_BOARD_MEMBERSHIP: '/editorial-board-membership',
   MEMBERSHIP_OTHERS: '/membership-others',

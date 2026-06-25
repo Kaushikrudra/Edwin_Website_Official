@@ -6,13 +6,13 @@ const Footer = () => {
   const quickLinks = [
     { name: "Home", path: "/" },
     { name: "About Us", path: "/about-us" },
-    { name: "Apply for Jobs", path: "/apply-for-jobs" },
+    { name: "Apply for Jobs", path: "/jobs" },
     { name: "Partnership Programme", path: "/partnership-programme" },
     { name: "FAQ", path: "/faq" },
   ];
 
   const services = [
-    { name: "Academicians", path: "/academicians" },
+    { name: "Academicians", path: "/Researchpaper" },
     { name: "R&D / EBI", path: "/rnd-ebi" },
     { name: "University & College", path: "/university-college" },
     { name: "Editors || NGO || Business", path: "/editors-ngo-business" },

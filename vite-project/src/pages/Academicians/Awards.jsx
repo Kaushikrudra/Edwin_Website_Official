@@ -596,6 +596,35 @@ export default function ApplyForAwardPage() {
     </div>
   </div>
 </section>
+
+<section className="bg-[#EEF5FF] py-10 px-4">
+  <div className="mx-auto max-w-7xl">
+
+    <div className="mb-8 text-center">
+      <h2 className="text-4xl font-bold text-[#082B63]">
+        Award Recipients
+      </h2>
+      <p className="mt-3 text-gray-600">
+        View all award recipients and recognition details.
+      </p>
+    </div>
+
+    <div className="overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-xl">
+      <iframe
+        src="https://edwin.co.in/member/new/get-awards.php?id=3"
+        title="Award Recipients"
+        className="h-[600px] w-full"
+        frameBorder="0"
+      />
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
       <section id="conference-table" className="bg-[#FFFFFF] px-4 py-14 lg:px-8">
   <div className="mx-auto max-w-[1500px]">
     <div className="mb-8 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">

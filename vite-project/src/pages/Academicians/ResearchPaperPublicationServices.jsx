@@ -391,6 +391,74 @@ export default function FacultyAndCoGuideRegistration() {
           </div>
         </section>
 
+    <section id="formatting-tool" className="px-5 py-20 bg-[#f4f8ff] font-sans">
+      <div className="max-w-[1150px] mx-auto rounded-[28px] border border-[#e1ecff] bg-white p-8 md:p-14 grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-10 items-center shadow-2xl">
+        
+        <div>
+          <span className="inline-block mb-5 rounded-full bg-blue-50 px-5 py-2 text-sm font-bold text-blue-700">
+            Academic Formatting Tool
+          </span>
+
+          <h2 className="mb-5 text-3xl md:text-[40px] font-extrabold leading-tight text-[#082f66]">
+            Format Your Research Paper in Minutes
+          </h2>
+
+          <p className="mb-7 text-base md:text-[17px] leading-8 text-gray-600">
+            Upload your academic document and prepare it in a clean,
+            professional, publication-ready format for journals, conferences,
+            thesis, and research submissions.
+          </p>
+
+          <ul className="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {[
+              "Research Paper Formatting",
+              "Journal Style Document Setup",
+              "Thesis & Manuscript Support",
+              "Fast Online Formatting Access",
+            ].map((item) => (
+              <li
+                key={item}
+                className="rounded-xl border border-blue-100 bg-[#f7faff] px-4 py-3 font-semibold text-[#12345f]"
+              >
+                <span className="mr-2 font-extrabold text-blue-700">✓</span>
+                {item}
+              </li>
+            ))}
+          </ul>
+
+          <a
+            href="https://formatting-tool-frontend.onrender.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block rounded-full bg-blue-700 px-8 py-4 text-[17px] font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-blue-800"
+          >
+            Open Formatting Tool
+          </a>
+        </div>
+
+        <div className="rounded-[24px] bg-gradient-to-br from-blue-700 to-[#082f66] p-7">
+          <div className="rounded-[18px] bg-white p-7 shadow-2xl">
+            <h4 className="mb-5 text-xl font-bold text-[#082f66]">
+              Document Preview
+            </h4>
+
+            <div className="mb-4 h-3 rounded-full bg-blue-100"></div>
+            <div className="mb-4 h-3 rounded-full bg-blue-100"></div>
+            <div className="mb-4 h-3 w-[65%] rounded-full bg-blue-100"></div>
+
+            <div className="my-6 rounded-2xl bg-blue-50 p-5 text-center font-extrabold text-blue-700">
+              Formatted Output
+            </div>
+
+            <div className="mb-4 h-3 rounded-full bg-blue-100"></div>
+            <div className="h-3 w-[65%] rounded-full bg-blue-100"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+
         <section className="bg-[#FFFFFF] px-5 py-20">
           <div className="mx-auto max-w-[1200px]">
             <div className="mx-auto max-w-3xl text-center">

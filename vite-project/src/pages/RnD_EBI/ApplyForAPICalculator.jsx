@@ -365,6 +365,55 @@ const ApiCalculator = () => {
   </div>
 </section>
 
+
+    <section id="smart-api-calculator" className="py-20 px-5 bg-gradient-to-br from-blue-50 via-white to-cyan-50 font-sans text-center">
+      <div className="max-w-7xl w-[95%] mx-auto rounded-3xl bg-white shadow-2xl p-8 md:p-14 border border-blue-100">
+        <div className="max-w-4xl mx-auto">
+          <span className="inline-block mb-5 px-5 py-2 rounded-full bg-blue-100 text-blue-700 font-semibold text-sm">
+            Edwin API Calculator
+          </span>
+
+          <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+            Smart API Calculator for Quick Academic & Technical Use
+          </h2>
+
+          <p className="text-gray-600 text-base md:text-lg leading-8 mb-8">
+            Use Edwin’s online API Calculator to perform quick calculations and
+            access a simple, fast, and user-friendly calculation interface
+            directly through your browser.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+            <div className="p-4 rounded-2xl bg-blue-50 text-blue-800 font-semibold">
+              Easy Online Access
+            </div>
+            <div className="p-4 rounded-2xl bg-blue-50 text-blue-800 font-semibold">
+              Fast Calculation Support
+            </div>
+            <div className="p-4 rounded-2xl bg-blue-50 text-blue-800 font-semibold">
+              Simple User Interface
+            </div>
+            <div className="p-4 rounded-2xl bg-blue-50 text-blue-800 font-semibold">
+              Useful for Daily Work
+            </div>
+          </div>
+
+          <a
+            href="https://edwin-api-calculator.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block px-8 py-4 rounded-full bg-blue-700 text-white font-bold shadow-lg hover:bg-blue-800 transition-all duration-300 hover:-translate-y-1"
+          >
+            Open API Calculator
+          </a>
+        </div>
+      </div>
+    </section>
+  
+
+
+
+
     </main>
   );
 };

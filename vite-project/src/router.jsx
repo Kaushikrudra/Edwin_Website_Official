@@ -304,7 +304,8 @@ const hashRedirects = [
 
 const redirectRoutes = [...hashRedirects, ...simpleRedirects];
 
-const router = createBrowserRouter([
+const router = createBrowserRouter(
+[
   {
     path: '/',
     element: <App />,
@@ -411,6 +412,10 @@ const router = createBrowserRouter([
     path: '*',
     element: <NotFound />,
   },
-]);
+],
+{
+  basename: '/',
+}
+);
 
 export default router;

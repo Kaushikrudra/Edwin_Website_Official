@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local/OS/Archive files
+*.lnk
+*.zip
+*.backup
